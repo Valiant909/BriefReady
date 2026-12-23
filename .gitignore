@@ -1,0 +1,17 @@
+# Secrets and local environment
+.env
+**/.env
+.venv/
+**/.venv/
+venv/
+**/venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors and OS files
+.vscode/
+.DS_Store
+Thumbs.db
