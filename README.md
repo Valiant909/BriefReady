@@ -7,7 +7,7 @@ BriefReady is an AI-assisted project requirement analysis tool designed to turn 
 Client requests are often incomplete or ambiguous. Missing requirements can lead to misunderstandings, scope changes, and rework.
 
 ## Solution
-BriefReady helps users review a client request and organize the information into:
+BriefReady organizes project requests into:
 - Confirmed requirements
 - Unclear requirements
 - Missing information
@@ -19,7 +19,7 @@ BriefReady helps users review a client request and organize the information into
 2. Submit the request for analysis.
 3. Review identified requirements.
 4. Check missing information and clarification questions.
-5. Review and edit the generated project brief.
+5. Review the generated project brief.
 6. Copy or download the result.
 
 ## Technology Stack
@@ -30,34 +30,28 @@ BriefReady helps users review a client request and organize the information into
 - Optional AI integration: Gemini API
 
 ## Project Structure
-```text
-BriefReady/
-├── backend/
-│   ├── main.py
-│   └── requirements.txt
-├── frontend/
-│   └── index.html
-├── .gitignore
-└── README.md
-```
+- `backend/main.py`
+- `backend/requirements.txt`
+- `frontend/index.html`
+- `.gitignore`
+- `README.md`
 
 ## Run Locally
+Install dependencies:
 
-### 1. Install dependencies
-```powershell
+```bash
 python -m pip install -r backend/requirements.txt
 ```
 
-### 2. Start the backend
-```powershell
+Start the backend:
+
+```bash
 python -m uvicorn main:app --reload --app-dir backend
 ```
 
-### 3. Open the frontend
 Open `frontend/index.html` using VS Code Live Server.
 
-Backend API documentation:
-`http://127.0.0.1:8000/docs`
+API documentation: `http://127.0.0.1:8000/docs`
 
 ## Current Limitations
 - Rule-based fallback may not understand every complex sentence or negation.
@@ -73,4 +67,4 @@ Backend API documentation:
 ## Repository
 https://github.com/Valiant909/BriefReady
 
-**Project status:** Working local prototype. Public deployment pending verification.
+Project status: Working local prototype.
