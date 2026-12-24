@@ -272,11 +272,11 @@ CLIENT REQUEST:
 
 
 
-  @app.get("/")
+@app.get("/")
 def home():
     frontend_file = Path(__file__).resolve().parent.parent / "frontend" / "index.html"
     return FileResponse(frontend_file)
-    }
+    
 
 
 @app.get("/api/health")

@@ -1,6 +1,4 @@
-from pathlib import Path
-
-html = r'''<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -460,7 +458,7 @@ html = r'''<!DOCTYPE html>
     "use strict";
 
     // Local development API. For deployment, replace this with the deployed backend URL.
-    const API_URL = "/api/analyze";
+    const API_URL = "http://127.0.0.1:8000/api/analyze";
 
     const requestInput = document.getElementById("projectRequest");
     const analyzeButton = document.getElementById("analyzeButton");
