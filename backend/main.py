@@ -3,6 +3,8 @@ import os
 import re
 from typing import Any
 
+from pathlib import Path
+from fastapi.responses import FileResponse
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -269,12 +271,11 @@ CLIENT REQUEST:
         return _fallback_analysis(original)
 
 
-@app.get("/")
+
+  @app.get("/")
 def home():
-    return {
-        "message": "BriefReady API is running.",
-        "docs": "/docs",
-        "health": "/api/health",
+    frontend_file = Path(__file__).resolve().parent.parent / "frontend" / "index.html"
+    return FileResponse(frontend_file)
     }
 
 
